@@ -66,21 +66,145 @@
 
 Momentic provides an AI‑powered testing platform for web, iOS, Android, and macOS applications. Engineers can author, run, and maintain automated tests using a visual editor, code‑first approach, or AI‑generated test scripts. The platform supports mobile device testing, real‑device clouds, regression testing, PR testing, accessibility audits, and integrates with CI/CD pipelines. Momentic serves enterprises and developers, offering pricing plans, enterprise features, and a developer portal for API access and SDKs.
 
-**Areas:** AI · Testing · Automation · Platform · Developer
+**Areas:** AI · Testing · Automation · QA · Mobile Testing · CI/CD · Developer · Platform
 
 ## Momentic on APIs.io
 
 Everything profiled for Momentic is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/momentic/](https://apis.io/providers/momentic/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Momentic Analytics API](https://apis.io/apis/momentic/momentic-analytics-api/) — The Analytics API from Momentic, for analytics.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Momentic Agentic Access](https://apis.io/agentic-access/momentic/momentic-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [ExternalRunGroupsResponse](https://apis.io/schemas/momentic/momentic-external-run-groups-response/)
+- [ExternalRunsResponse](https://apis.io/schemas/momentic/momentic-external-runs-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Momentic Context](https://apis.io/jsonld/momentic/momentic-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Momentic Analytics Openapi Overlay](https://apis.io/overlays/momentic/momentic-analytics-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Momentic API Rules](https://apis.io/rules/momentic/momentic-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Momentic Authentication](https://apis.io/security/momentic/momentic-authentication/)
+- [Momentic Domain Security](https://apis.io/security/momentic/momentic-domain-security/)
+- [Momentic Trust Center](https://apis.io/security/momentic/momentic-trust-center/)
+- [Momentic Vulnerability Disclosure](https://apis.io/security/momentic/momentic-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Momentic Plans Pricing](https://apis.io/plans/momentic/momentic-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Momentic Rate Limits](https://apis.io/rate-limits/momentic/momentic-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://momentic.ai)
+- [Documentation](https://momentic.ai/docs)
+- [Getting started](https://momentic.ai/docs/mo/quickstart)
+- [API reference](https://momentic.ai/docs/api-reference/overview)
+- [Pricing](https://momentic.ai/pricing)
+- [Changelog](https://momentic.ai/docs/changelog)
+- [Blog](https://momentic.ai/blog)
+- [Security](https://momentic.ai/security)
+- [Compliance](https://momentic.ai/security)
+- [Terms of service](https://momentic.ai/tos)
+- [Privacy policy](https://momentic.ai/privacy)
+- [GitHub](https://github.com/momentic-ai)
+- [Status](https://status.momentic.ai/)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/momentic/](https://apis.io/providers/momentic/).
+**Kin Score 71.8** — exemplar · rubric 0.43.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 61.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 67.1 |
+| Developer ergonomics | 73.7 |
+| Access clarity | 61.3 |
+
+**Agent readiness 67.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | deployed |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | served (partial credit) |
+| Oss Agent Tooling | na |
+| Cli | three_quarters (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 35.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/momentic/](https://apis.io/providers/momentic/).
 
 ## How this profile is made
 
